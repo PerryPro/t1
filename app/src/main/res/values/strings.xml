@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网络延迟测试</string>
+    <string name="title_latency">网络延迟测试</string>
+    <string name="title_accounting">记账</string>
+    <string name="title_statistics">统计</string>
+    <string name="hint_amount">金额</string>
+    <string name="hint_note">备注（可选）</string>
+    <string name="btn_add_record">添加记录</string>
+    <string name="category_food">餐饮</string>
+    <string name="category_transport">交通</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_entertainment">娱乐</string>
+    <string name="category_housing">住房</string>
+    <string name="category_medical">医疗</string>
+    <string name="category_other">其他</string>
+</resources>

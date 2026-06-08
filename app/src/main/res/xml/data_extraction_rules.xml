@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <rule
+        kind="include"
+        path="data/com.example.networklatencytest/databases" />
+    <rule
+        kind="exclude"
+        path="data/com.example.networklatencytest/shared_prefs" />
+</resources>
