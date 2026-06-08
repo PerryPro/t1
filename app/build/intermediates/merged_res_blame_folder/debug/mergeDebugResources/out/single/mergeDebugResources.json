@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/xml_data_extraction_rules.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_fragment_statistics.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_fragment_add_record.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/fragment_add_record.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-debug-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.networklatencytest.app-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_item_category.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/item_category.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_activity_main.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_item_record.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/item_record.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/xml_backup_rules.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_fragment_records.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/fragment_records.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/layout_activity_accounting.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/layout/activity_accounting.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-debug-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.4/com.example.networklatencytest.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/item_category.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/activity_accounting.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/activity_accounting.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/fragment_statistics.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/fragment_records.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/fragment_records.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/item_record.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/item_record.xml"
+    },
+    {
+        "merged": "com.example.networklatencytest.app-mergeDebugResources-39:/layout/fragment_add_record.xml",
+        "source": "com.example.networklatencytest.app-main-42:/layout/fragment_add_record.xml"
+    }
+]

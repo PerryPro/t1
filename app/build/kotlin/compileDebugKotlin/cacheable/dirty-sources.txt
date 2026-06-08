@@ -1,0 +1,13 @@
+/workspace/app/src/main/java/com/example/networklatencytest/fragment/AddRecordFragment.kt
+/workspace/app/src/main/java/com/example/networklatencytest/data/RecordRepository.kt
+/workspace/app/src/main/java/com/example/networklatencytest/ui/MainActivity.kt
+/workspace/app/src/main/java/com/example/networklatencytest/fragment/StatisticsFragment.kt
+/workspace/app/src/main/java/com/example/networklatencytest/fragment/RecordsFragment.kt
+/workspace/app/src/main/java/com/example/networklatencytest/adapter/RecordAdapter.kt
+/workspace/app/src/main/java/com/example/networklatencytest/data/RecordDao.kt
+/workspace/app/src/main/java/com/example/networklatencytest/data/AppDatabase.kt
+/workspace/app/src/main/java/com/example/networklatencytest/data/Categories.kt
+/workspace/app/src/main/java/com/example/networklatencytest/ui/AccountingActivity.kt
+/workspace/app/src/main/java/com/example/networklatencytest/adapter/AccountingPagerAdapter.kt
+/workspace/app/src/main/java/com/example/networklatencytest/data/Record.kt
+/workspace/app/src/main/java/com/example/networklatencytest/viewmodel/RecordViewModel.kt

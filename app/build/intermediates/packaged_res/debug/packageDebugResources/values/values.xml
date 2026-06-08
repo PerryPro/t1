@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_gray">#FFF5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="card_white">#FFFFFFFF</color>
+    <color name="green_500">#FF4CAF50</color>
+    <color name="latency_bad">#FFF44336</color>
+    <color name="latency_good">#FF4CAF50</color>
+    <color name="latency_medium">#FFFFC107</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="red_500">#FFF44336</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">网络延迟测试</string>
+    <string name="btn_add_record">添加记录</string>
+    <string name="category_entertainment">娱乐</string>
+    <string name="category_food">餐饮</string>
+    <string name="category_housing">住房</string>
+    <string name="category_medical">医疗</string>
+    <string name="category_other">其他</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_transport">交通</string>
+    <string name="hint_amount">金额</string>
+    <string name="hint_note">备注（可选）</string>
+    <string name="title_accounting">记账</string>
+    <string name="title_latency">网络延迟测试</string>
+    <string name="title_statistics">统计</string>
+    <style name="Theme.NetworkLatencyTest" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+</resources>
